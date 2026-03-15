@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Real-time Notifications System will be implemented using WebSocket technology (Socket.IO) to provide bidirectional, event-driven communication between the Node.js/Express backend and React/TypeScript frontend. The system will integrate seamlessly with the existing JWT authentication, MongoDB database, and role-based access control.
+The Real-time Notifications System will be implemented using WebSocket technology (Socket.IO) to provide bidirectional, event-driven communication between the Node.js/Express backend and Nextjs with TypeScript frontend. The system will integrate seamlessly with the existing JWT authentication, MongoDB database, and role-based access control.
 
 The architecture follows a pub-sub pattern where the backend publishes notification events, and connected clients subscribe to receive relevant notifications based on their user ID and role. All notifications will be persisted to MongoDB for historical tracking and offline delivery.
 
